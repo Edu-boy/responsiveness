@@ -1,0 +1,138 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+main{
+    height: fit-content;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    justify-content: center;
+    background-color: whitesmoke;
+
+    div{
+        height: 15em;
+        width: 20%;
+        /* background-color: blue; */
+
+    }
+
+    .one{
+        background-color: khaki;
+    }
+
+    .two{
+        background-color: yellow;
+    }
+
+    .three{
+        background-color: green;
+    }
+
+    .four{
+        background-color: khaki;
+    }
+
+    .five{
+        background-color: pink;
+    }
+
+    .six{
+        background-color: purple;
+    }
+}
+
+@media only screen and (max-width: 400px){
+    main{
+        div{
+            height: 15em;
+            width: 90%;
+        }
+
+        .one{
+        background-image: url(https://cdn.sanity.io/images/czqk28jt/prod_th_us/75122ecab64e30009c93ac57283ba2670fc572d6-1280x1280.png?w=750&q=40&fit=max&auto=format);
+            
+        background-size: contain;
+        background-position: center;
+        }
+
+        .three{
+            background-image: url(https://ng.jumia.is/cms/0-0-0-sandbox/freelinks/watches-sunglasses_300x300.png);
+            background-size: contain;
+            background-position: center;
+        }
+
+        .five{
+            background-image: url(https://ng.jumia.is/cms/0-0-0-sandbox/freelinks/automobile_300x300.png);
+            background-size: contain;
+            background-position: center;
+        }
+    }
+}
+
+@media only screen and (min-width: 400px){
+    main{
+        div{
+            height: 18em;
+            width: 49%;
+        }
+          .one{
+        background-image: url(https://cdn.sanity.io/images/czqk28jt/prod_th_us/75122ecab64e30009c93ac57283ba2670fc572d6-1280x1280.png?w=750&q=40&fit=max&auto=format);
+            
+        background-size: contain;
+        background-position: center;
+        }
+
+        .two{
+            background-image: url(https://ng.jumia.is/cms/0-0-0-sandbox/freelinks/watches-sunglasses_300x300.png);
+            background-size: contain;
+            background-position: center;
+        }
+
+         .five{
+            background-image: url(https://ng.jumia.is/cms/0-0-0-sandbox/freelinks/automobile_300x300.png);
+            background-size: contain;
+            background-position: center;
+        }
+
+        .four{
+            background-image: url(https://ng.jumia.is/cms/0-0-black-friday/2024/Thumbnails/electronics.png);
+            background-size: contain;
+            background-position: center;
+        }
+
+        .six{
+            background-image: url(https://ng.jumia.is/cms/0-0-black-friday/2024/Thumbnails/fashion.png);
+            background-position: center;
+            background-size: contain;
+        }
+
+        .three{
+            background-image: url(https://glovo.dhmedia.io/image/customer-assets-glovo/countries/Stores/bjqayhyh0x0trsnujkfn);
+            background-position: center;
+            background-size: contain;
+            background-repeat: no-repeat;
+        }
+        
+    }
+}
+
+@media only screen and (min-width: 572px){
+    main{
+        div{
+            height: 15em;
+            width: 29%;
+        }
+    }
+}
+
+@media only screen and (min-width: 730px){
+    main{
+        div{
+            height: 19em;
+            width: 33%;
+        }
+    }
+}
